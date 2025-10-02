@@ -1,0 +1,21 @@
+return {
+    -- Aquí importas todos tus plugins individuales
+    { import = "plugins.autopairs" },
+    { import = "plugins.bufferline" },
+    { import = "plugins.cmp" },
+    { import = "plugins.colorschemes" },
+    { import = "plugins.dashboard-nvim" },
+    { import = "plugins.harpoon" },
+    { import = "plugins.lspconfig" },
+    { import = "plugins.lualine" },
+    { import = "plugins.luasnip" },
+    { import = "plugins.mason-lspconfig" },
+    { import = "plugins.mason" },
+    { import = "plugins.noice" },
+    { import = "plugins.oil" },
+    { import = "plugins.telescope" },
+    { import = "plugins.toggleterm" },
+    { import = "plugins.treesitter" },
+    { import = "plugins.web-devicons" },
+    { import = "plugins.which-key" },
+}

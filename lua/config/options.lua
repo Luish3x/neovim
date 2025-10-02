@@ -25,3 +25,11 @@ o.sidescrolloff = 10 -- minimum number of columns to keep above and below the cu
 
 --o.syntax = "on"
 
+-- lua/config/options.lua
+vim.opt.guicursor = table.concat({
+  "v-sm:block",          -- Cursor en bloque para modos normales
+  "c-i-ci-ve:ver25",           -- Barra vertical para inserción
+  "n-r-cr-o:hor20",            -- Barra horizontal para reemplazo
+  "a:blinkwait700-blinkoff400-blinkon250",  -- Configuración de parpadeo
+  "sm:block-blinkwait175-blinkoff150-blinkon175"  -- showmatch con parpadeo
+}, ",")

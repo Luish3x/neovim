@@ -1,4 +1,3 @@
-
 return {
     "hrsh7th/nvim-cmp", -- nvim-cmp ya lo tienes
     dependencies = {
@@ -33,7 +32,7 @@ return {
 			  { name = 'path'},
 			  --{ name = 'cmdline'},
 			  --{ name = 'lspconfig'},
-			  --{ name = 'friendly_snippets'},
+			  { name = 'friendly_snippets'},
 			},
 		})
     end,

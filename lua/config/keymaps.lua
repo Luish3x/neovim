@@ -15,8 +15,8 @@ map ('i', '<C-l>', '<right>', def_ops)
 map({"n", "v"}, "<C-c>", [["+y]])
 
 -- Moverse atravez de las ventanas en nvim 
-map ("n", "<A-j>", "<cmd>bn<cr>")
-map ("n", "<A-k>", "<cmd>bp<cr>")
+map ("n", "<A-k>", "<cmd>bn<cr>")
+map ("n", "<A-j>", "<cmd>bp<cr>")
 map ("n", "<A-c>", "<cmd>bd<cr>")
 
 -- Telescope 

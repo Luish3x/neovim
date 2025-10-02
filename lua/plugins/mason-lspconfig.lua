@@ -9,7 +9,7 @@ return {
 				"rust_analyzer",
 				"jdtls",          -- Java
 				"clangd",         -- C, C++
-				"csharp_ls",      -- C#
+				--"csharp_ls",      -- C#
 				"pyright",        -- Python
 			--	"gopls",          -- Go
 				"html",           -- HTML
